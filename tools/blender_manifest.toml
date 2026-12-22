@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "polyhedra_lab"
+version = "1.0.0"
+name = "Polyhedra Lab"
+tagline = "Uniform polyhedra, stellations and Conway notation"
+maintainer = "Drakan <drakan.addons@gmail.com>"
+type = "add-on"
+
+website = "https://github.com/Drakan1955/polyhedra-lab"
+support = "https://github.com/Drakan1955/polyhedra-lab/issues"
+
+tags = ["Add Mesh"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Drakan"]
